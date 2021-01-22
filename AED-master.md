@@ -1,0 +1,8 @@
+<h1>AED master is AEDmaster</h1>
+Een <a href="https://www.aedmaster.nl/aed-kopen/">AED kopen</a> bij AEDmaster? Dat kan, maar wij zijn meer! Iedereen heeft wel iemand in zijn/haar omgeving zitten die overleden is door een hartaanval of te maken heeft gehad met hartfalen. Voor ons is dit ook het geval. Wij zijn al jaren werkzaam in de veiligheidsbranche. Hebben veel ervaring met AED cursussen, het opstellen van noodplannen en de verkoop van AED producten. Uiteindelijk hebben alle bovenstaande punten geleid tot de oprichting van AEDmaster.
+<h2>AED en meer</h2>
+Wij vinden het belangrijk om, naast de verkoop van AED's, ook ons steentje bij te dragen op maatschappelijk vlak. Wij bereiken dit door; voorlichting te geven, belangeloos beschikbaar stellen van AED's en sponsoring van buurt AED's. Daarnaast proberen wij de bewustwording te vergroten door extra informatie te verschaffen omtrent de <a href="https://www.aedmaster.nl/">AED</a> en het gebruik hiervan. Ook hebben wij er voor gezorgd dat het mogelijk is om uw oude AED in te leveren, zodat deze gerecycled kan worden. Hiermee dragen wij niet alleen ons maatschappelijke steentje bij maar denken wij ook aan het milieu. Voor ons is dat niet meer dan logisch!
+
+Dus heeft u vragen of bent u voornemens een evenement te organiseren? Laat ons het weten, zodat wij samen de wereld een stukje veiliger maken.
+
+<strong>Tot slot: Onze AED's worden gemiddeld 3x per maand ingezet. </strong>
